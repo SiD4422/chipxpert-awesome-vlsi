@@ -42,6 +42,7 @@ Commercial resources are included where they are the de-facto standard, and mark
 - [cocotb](https://github.com/cocotb/cocotb) — write testbenches in Python; low barrier, surprisingly powerful.
 - [GTKWave](https://github.com/gtkwave/gtkwave) / [Surfer](https://surfer-project.org/) — waveform viewers.
 - [UVM](https://www.accellera.org/downloads/standards/uvm) — the standard constrained-random verification methodology (needs a UVM-capable simulator).
+- [ChipXpert Lab](https://lab.chipxpert.in/) — free in-browser Verilog/SystemVerilog playground: simulate (Icarus Verilog), lint (Verilator), run Python **cocotb** and class-based SystemVerilog testbenches, synthesize (Yosys), and take RTL to gate-level — no install, no signup.
 
 ## Synthesis
 
@@ -79,6 +80,7 @@ Commercial resources are included where they are the de-facto standard, and mark
 
 - [SymbiYosys (sby)](https://github.com/YosysHQ/sby) — open formal property checking front-end for Yosys.
 - [SVA](https://www.accellera.org/) — SystemVerilog Assertions; the language of properties.
+- [ChipXpert Lab — /formal](https://lab.chipxpert.in/formal) — prove SystemVerilog assertions in the browser with SymbiYosys (bounded model checking & k-induction), free and no install.
 
 ## Books
 
